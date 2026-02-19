@@ -1,12 +1,10 @@
-import './App.css'
+import {Provider} from "./components/ui/provider.tsx";
+import CocktailLibrary from "./components/cocktail_library/CocktailLibrary.tsx";
 
 function App() {
-
-  return (
-    <>
-     Cocktail App
-    </>
-  )
+  return <Provider>
+    <CocktailLibrary/>
+  </Provider>
 }
 
 export default App
